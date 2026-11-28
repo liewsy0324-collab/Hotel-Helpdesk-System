@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+        background:
+        /* Large circles */
+        radial-gradient(circle at 8% 15%, rgba(160,160,160,0.25) 0 55px, transparent 57px),
+        radial-gradient(circle at 22% 65%, rgba(150,150,150,0.22) 0 75px, transparent 77px),
+        radial-gradient(circle at 45% 30%, rgba(255,255,255,0.45) 0 65px, transparent 67px),
+        radial-gradient(circle at 68% 72%, rgba(255,255,255,0.35) 0 85px, transparent 87px),
+        radial-gradient(circle at 88% 20%, rgba(255,255,255,0.30) 0 60px, transparent 62px),
+
+        /* Medium circles */
+        radial-gradient(circle at 15% 40%, rgba(140,140,140,0.20) 0 30px, transparent 32px),
+        radial-gradient(circle at 35% 80%, rgba(150,150,150,0.25) 0 40px, transparent 42px),
+        radial-gradient(circle at 55% 15%, rgba(255,255,255,0.35) 0 35px, transparent 37px),
+        radial-gradient(circle at 78% 45%, rgba(255,255,255,0.30) 0 45px, transparent 47px),
+        radial-gradient(circle at 95% 75%, rgba(255,255,255,0.25) 0 35px, transparent 37px),
+
+        /* Small circles */
+        radial-gradient(circle at 5% 75%, rgba(130,130,130,0.25) 0 18px, transparent 20px),
+        radial-gradient(circle at 28% 25%, rgba(150,150,150,0.22) 0 15px, transparent 17px),
+        radial-gradient(circle at 42% 55%, rgba(255,255,255,0.50) 0 20px, transparent 22px),
+        radial-gradient(circle at 62% 40%, rgba(255,255,255,0.40) 0 16px, transparent 18px),
+        radial-gradient(circle at 82% 85%, rgba(255,255,255,0.35) 0 22px, transparent 24px),
+        radial-gradient(circle at 96% 35%, rgba(255,255,255,0.30) 0 14px, transparent 16px),
+
+        /* Base gradient */
+        linear-gradient(135deg, #ffffff 0%, #d0d0d0 50%, #808080 100%);
+
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+
+.system-title{
+    font-family: Helvetica;
+    font-weight: bold;
+    font-size: 60px;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+.description-caption{
+    font-family: Helvetica;
+    font-size: 24px;
+    margin-top: 5px;
+    margin-left: 40px;
+}
+
+.welcome-title{
+    font-family: Helvetica;
+    font-weight: bold;
+    font-size: 48px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+.welcome-caption{
+    font-family: Helvetica;
+    font-size: 21px;
+    margin-top: 5px;
+    margin-left: 40px;
+}
+
+.datetime{
+    text-align: center;
+}
+
+.time{
+     font-family: Helvetica;
+     font-weight: bold;
+     font-size: 36px;
+     margin-top: 100px;
+}
+
+.date{
+    font-family: Helvetica;
+    font-weight: lighter;
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+.current-time{
+    font-family: Helvetica;
+    font-weight: normal;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.login-role {
+font-family: Helvetica;
+font-weight: bold;
+font-size: 21px;
+margin-top: 210px;
+margin-left: 210px;
+}
+
+.login-caption {
+font-family: Helvetica;
+font-weight: lighter;
+font-size: 14px;
+margin-top: 5px;
+margin-left: 210px;
+}
+
+.login-buttons {
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: stretch;
+background-color: #ffffff;
+border-top: 1px solid #d0d0d0;
+box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
+font-family: Helvetica;
+font-weight: lighter;
+}
+
+.role-option {
+position: relative;
+flex: 1;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 90px;
+padding: 20px 10px;
+font-family: Helvetica, Arial, sans-serif;
+font-size: 16px;
+font-weight: normal;
+text-align: center;
+text-decoration: none;
+color: #515151;
+background-color: #ffffff;
+cursor: pointer;
+transition: color 0.3s ease;
+}
+
+.role-option:hover {
+color: #000000;
+}
+
+.role-option::after {
+content: "";
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 3px;
+background-color: #000000;
+transform: scaleX(0);
+transform-origin: center;
+transition: transform 0.3s ease;
+}
+
+.role-option:hover::after {
+transform: scaleX(1);
+}
+
+@media (max-width: 600px) {
+.login-role {
+margin-left: 20px;
+}
+
+.login-caption {
+    margin-left: 20px;
+}
+
+.role-option {
+    min-height: 70px;
+    font-size: 14px;
+}
+}
+
+
+.content-glow {
+    position: relative;
+    isolation: isolate;
+}
+
+.content-glow::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 650px;
+    z-index: -1;
+
+    background: radial-gradient(
+        ellipse at 30% 35%,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(255, 255, 255, 0.65) 35%,
+        rgba(255, 255, 255, 0) 75%
+    );
+
+    filter: blur(45px);
+    pointer-events: none;
+}

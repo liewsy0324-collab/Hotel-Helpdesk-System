@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background and layout */
+body {
+    min-height: 100vh;
+    display: flex;
+    font-family: Helvetica;
+
+
+    background:
+        /* Large circles */
+        radial-gradient(circle at 8% 15%, rgba(160,160,160,0.25) 0 55px, transparent 57px),
+        radial-gradient(circle at 22% 65%, rgba(150,150,150,0.22) 0 75px, transparent 77px),
+        radial-gradient(circle at 45% 30%, rgba(255,255,255,0.45) 0 65px, transparent 67px),
+        radial-gradient(circle at 68% 72%, rgba(255,255,255,0.35) 0 85px, transparent 87px),
+        radial-gradient(circle at 88% 20%, rgba(255,255,255,0.30) 0 60px, transparent 62px),
+
+        /* Medium circles */
+        radial-gradient(circle at 15% 40%, rgba(140,140,140,0.20) 0 30px, transparent 32px),
+        radial-gradient(circle at 35% 80%, rgba(150,150,150,0.25) 0 40px, transparent 42px),
+        radial-gradient(circle at 55% 15%, rgba(255,255,255,0.35) 0 35px, transparent 37px),
+        radial-gradient(circle at 78% 45%, rgba(255,255,255,0.30) 0 45px, transparent 47px),
+        radial-gradient(circle at 95% 75%, rgba(255,255,255,0.25) 0 35px, transparent 37px),
+
+        /* Small circles */
+        radial-gradient(circle at 5% 75%, rgba(130,130,130,0.25) 0 18px, transparent 20px),
+        radial-gradient(circle at 28% 25%, rgba(150,150,150,0.22) 0 15px, transparent 17px),
+        radial-gradient(circle at 42% 55%, rgba(255,255,255,0.50) 0 20px, transparent 22px),
+        radial-gradient(circle at 62% 40%, rgba(255,255,255,0.40) 0 16px, transparent 18px),
+        radial-gradient(circle at 82% 85%, rgba(255,255,255,0.35) 0 22px, transparent 24px),
+        radial-gradient(circle at 96% 35%, rgba(255,255,255,0.30) 0 14px, transparent 16px),
+
+        /* Base gradient */
+        linear-gradient(135deg, #ffffff 0%, #d0d0d0 50%, #808080 100%);
+
+    background-attachment: fixed;
+}
+
+/* Upper-left background glow */
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 650px;
+    z-index: -1;
+
+    background: radial-gradient(
+        ellipse at 30% 35%,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(255, 255, 255, 0.65) 35%,
+        rgba(255, 255, 255, 0) 75%
+    );
+
+    filter: blur(45px);
+    pointer-events: none;
+}
+
+/* Login form appearance */
+.login-box {
+    width: 380px;
+    height: 350px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.35);
+    position: relative;
+    isolation: isolate;
+    margin: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Receptionist Login title */
+.administrator-login-title {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 45px;
+    color: #222;
+    font-size: 24px;
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+/* Username label */
+.username-label {
+    font-size: 16px;
+    display: block;
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+/* Password label */
+.password-label {
+    font-size: 16px;
+    display: block;
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+/* Username and password input fields */
+.form-control {
+    width: 100%;
+    height: 40px;
+    background: white;
+    border-radius: 4px;
+    border: 1px solid silver;
+    margin: 10px 0 18px 0;
+    padding: 0 10px;
+}
+
+/* Login button */
+.submit-button {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: 40px;
+    border: none;
+    background: #000000;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    border-radius: 4px;
+    transition: 0.3s;
+    font-family: Helvetica;
+    font-weight: lighter
+}
+
+/* Login button hover effect */
+.submit-button:hover {
+    opacity: 0.7;
+}
